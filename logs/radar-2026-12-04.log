@@ -1,0 +1,17 @@
+2026-12-04 18:59:34,927 INFO downloading 505 tickers
+2026-12-04 19:00:08,242 INFO fundamentals: 0 refreshed, 499 on file, 0 still missing
+2026-12-04 19:00:11,210 INFO daily plays: 7 setups, 1 with a liquid contract
+2026-12-04 19:00:28,364 INFO paper: 102 contracts marked, 0 not found in the chain
+2026-12-04 19:00:28,367 INFO day 2026-12-04: 497 ranked, 1 plays, 53 LEAP ideas, 0 LEAPs opened, 0 ideas closed, portfolio nan vs SPY 9997
+2026-12-04 19:00:28,375 ERROR run failed:
+Traceback (most recent call last):
+  File "/home/runner/work/stock-radar/stock-radar/radar.py", line 168, in <module>
+    sys.exit(run_once())
+             ^^^^^^^^^^
+  File "/home/runner/work/stock-radar/stock-radar/radar.py", line 156, in run_once
+    report.build(con, cfg, rad, px, plays, lp, day)
+  File "/home/runner/work/stock-radar/stock-radar/report.py", line 349, in build
+    r1, r2 = pr[-1][1] / pr[0][1] - 1, pr[-1][2] / pr[0][2] - 1
+             ~~~~~~~~~~^~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'NoneType' and 'float'
+
